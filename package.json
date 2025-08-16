@@ -1,0 +1,33 @@
+{
+  "name": "playwright-keyword-framework",
+  "version": "1.0.0",
+  "description": "Keyword driven automation framework using Playwright and JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "allure generate allure-results --clean && allure open",
+    "clean": "rm -rf test-results allure-results allure-report"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "allure-commandline": "^2.22.0",
+    "allure-playwright": "^2.3.0",
+    "axios": "^1.10.0",
+    "base64url": "^3.0.1",
+    "clipboardy": "^2.3.0",
+    "csv-parse": "^5.5.2",
+    "dotenv": "^16.0.3",
+    "experimental-allure-playwright": "^0.0.3",
+    "node-html-parser": "^6.1.4",
+    "papaparse": "^5.4.1",
+    "qs": "6.12.0",
+    "unzipper": "^0.12.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@executeautomation/playwright-mcp-server": "^1.0.6",
+    "@playwright/test": "^1.54.0"
+  }
+}
