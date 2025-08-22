@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- navigation "main navigation":
+  - link "letcode":
+    - /url: /
+    - img "letcode"
+  - link "Work-Space":
+    - /url: /test
+  - text: Products Grooming
+  - link "Courses":
+    - /url: /courses
+  - link "Contact":
+    - /url: /contact
+  - button ""
+- heading "Upload and Download" [level=1]
+- heading "Upload" [level=2]
+- text: No file is uploaded, it's a dummy site for learning.
+- button " Choose a file…"
+- text:  Choose a file…
+- heading "Download" [level=2]
+- button "Download Pdf Download Text":
+  - link "Download Excel":
+    - /url: assets/files/sample.xlsx
+- button "Download Pdf":
+  - link "Download Pdf":
+    - /url: assets/files/sample.pdf
+- button "Download Text":
+  - link "Download Text":
+    - /url: assets/files/sample.txt
+- paragraph: Insight
+- text:  On completion of this exercise, you can learn the following concepts.
+- list:
+  - listitem: How to download & upload files
+  - listitem: ChromeOption class
+  - listitem: SetFileDetector
+- iframe
+- button "Watch tutorial"
+- insertion
+- insertion
+- insertion:
+  - iframe
+- contentinfo:
+  - paragraph: LetCode by Koushik Chatterjee
+  - paragraph: Empowering Test Automation Engineers through learning
+  - paragraph:
+    - text: © 2025 LetCode | Created by
+    - link "Koushik Chatterjee":
+      - /url: https://www.linkedin.com/in/ortoni/
+    - text: "&"
+    - link "Bollineni Lakshmi Yaswanth":
+      - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+```

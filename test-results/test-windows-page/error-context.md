@@ -1,0 +1,56 @@
+# Page snapshot
+
+```yaml
+- navigation "main navigation":
+  - link "letcode":
+    - /url: /
+    - img "letcode"
+  - link "Work-Space":
+    - /url: /test
+  - text: Products Grooming
+  - link "Courses":
+    - /url: /courses
+  - link "Contact":
+    - /url: /contact
+  - button ""
+- heading "Windows" [level=1]
+- text: Goto Home
+- button "Goto Home Open muiltple windows": Open Home Page
+- text: Open muiltple windows
+- button "Muiltiple windows"
+- list:
+  - listitem: Click on the home button
+  - listitem: Goto the newly opened tab
+  - listitem: Print the title of the page
+  - listitem: Close the parent window
+  - listitem: Close the child window
+  - listitem: Click on the Muiltiple windows button
+  - listitem: Print all the window title
+  - listitem: Close all the windows
+- paragraph: Insight
+- text:  On completion of this exercise, you can learn the following concepts.
+- list:
+  - listitem: Window Handling concept
+  - listitem: close()
+  - listitem: quit()
+  - listitem: getTitle()
+  - listitem: List
+  - listitem: Set - LinkedHashSet
+  - listitem: Iterator or loop
+- iframe
+- button "Watch tutorial"
+- insertion
+- insertion
+- insertion:
+  - iframe
+- contentinfo:
+  - paragraph: LetCode by Koushik Chatterjee
+  - paragraph: Empowering Test Automation Engineers through learning
+  - paragraph:
+    - text: © 2025 LetCode | Created by
+    - link "Koushik Chatterjee":
+      - /url: https://www.linkedin.com/in/ortoni/
+    - text: "&"
+    - link "Bollineni Lakshmi Yaswanth":
+      - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+```

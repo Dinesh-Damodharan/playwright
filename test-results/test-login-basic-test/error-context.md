@@ -1,0 +1,45 @@
+# Page snapshot
+
+```yaml
+- navigation "main navigation":
+  - link "letcode":
+    - /url: /
+    - img "letcode"
+  - link "Work-Space":
+    - /url: /test
+  - text: Products Grooming
+  - link "Courses":
+    - /url: /courses
+  - link "Contact":
+    - /url: /contact
+  - button ""
+- heading "Fake Store" [level=1]
+- insertion
+- heading "Login" [level=2]
+- text: Username
+- textbox "Enter Username"
+- text:  Password
+- textbox "Enter Password"
+- text: 
+- button "Login"
+- separator
+- paragraph: "Username: mor_2314"
+- paragraph: "Password: 83r5^_"
+- paragraph:
+  - text: "Credit: Built using"
+  - link "Fakestoreapi":
+    - /url: https://fakestoreapi.com/
+- insertion
+- insertion:
+  - iframe
+- contentinfo:
+  - paragraph: LetCode by Koushik Chatterjee
+  - paragraph: Empowering Test Automation Engineers through learning
+  - paragraph:
+    - text: © 2025 LetCode | Created by
+    - link "Koushik Chatterjee":
+      - /url: https://www.linkedin.com/in/ortoni/
+    - text: "&"
+    - link "Bollineni Lakshmi Yaswanth":
+      - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+```

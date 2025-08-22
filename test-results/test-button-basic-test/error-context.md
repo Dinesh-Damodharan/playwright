@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- navigation "main navigation":
+  - link "letcode":
+    - /url: /
+    - img "letcode"
+  - link "Work-Space":
+    - /url: /test
+  - text: Products Grooming
+  - link "Courses":
+    - /url: /courses
+  - link "Contact":
+    - /url: /contact
+  - button ""
+- heading "Button" [level=1]
+- text: Goto Home and come back here using driver commanda
+- button "Goto Home and come back here using driver commanda": Goto Home
+- text: Get the X & Y co-ordinates
+- button "Find Location"
+- text: Find the color of the button
+- button "Find the color of the button": What is my color?
+- text: Find the height & width of the button
+- button "How tall & fat I am?"
+- text: Confirm button is disabled
+- button "Disabled" [disabled]
+- text: Click and Hold Button
+- button "Button Hold!":
+  - heading "Button Hold!" [level=2]
+- paragraph: Insight
+- text:  On completion of this exercise, you can learn the following concepts.
+- list:
+  - listitem: click()
+  - listitem: driver navigation commands
+  - listitem: getLocation()
+  - listitem: getCss()
+  - listitem: getSize()
+  - listitem: isEnabled()
+- iframe
+- button "Watch tutorial"
+- insertion
+- insertion
+- contentinfo:
+  - paragraph: LetCode by Koushik Chatterjee
+  - paragraph: Empowering Test Automation Engineers through learning
+  - paragraph:
+    - text: © 2025 LetCode | Created by
+    - link "Koushik Chatterjee":
+      - /url: https://www.linkedin.com/in/ortoni/
+    - text: "&"
+    - link "Bollineni Lakshmi Yaswanth":
+      - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+```

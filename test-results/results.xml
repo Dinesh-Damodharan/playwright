@@ -1,0 +1,313 @@
+<testsuites id="" name="" tests="10" failures="5" skipped="0" errors="0" time="42.327009">
+<testsuite name="test/alert.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="0" skipped="0" time="6.933" errors="0">
+<testcase name="basic test" classname="test/alert.test.js" time="6.933">
+<system-out>
+<![CDATA[Alert text: Hey! Welcome to LetCode
+Alert text: Are you happy with LetCode?
+Alert text: Enter your name
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/alertfunction.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="1" skipped="0" time="3.265" errors="0">
+<testcase name="handle all alert types - native + modern" classname="test/alertfunction.test.js" time="3.265">
+<failure message="alertfunction.test.js:5:1 handle all alert types - native + modern" type="FAILURE">
+<![CDATA[  test/alertfunction.test.js:5:1 › handle all alert types - native + modern ────────────────────────
+
+    ReferenceError: expect is not defined
+
+       at pages/AlertPage.js:66
+
+      64 |     async triggerAlert(selector) {
+      65 |         const locator = this.page.locator(selector);
+    > 66 |         await expect(locator).toBeVisible();
+         |         ^
+      67 |         await locator.click();
+      68 |     }
+      69 |
+        at AlertPage.triggerAlert (/Users/grootan/Documents/playWright Learning/pages/AlertPage.js:66:9)
+        at AlertPage.handleAllAlertTypes (/Users/grootan/Documents/playWright Learning/pages/AlertPage.js:72:20)
+        at /Users/grootan/Documents/playWright Learning/test/alertfunction.test.js:10:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/test-alertfunction-handle-all-alert-types---native-modern/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-alertfunction-handle-all-alert-types---native-modern/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-alertfunction-handle-all-alert-types---native-modern/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/test-alertfunction-handle-all-alert-types---native-modern/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/test-alertfunction-handle-all-alert-types---native-modern/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-alertfunction-handle-all-alert-types---native-modern/test-failed-1.png]]
+
+[[ATTACHMENT|test-alertfunction-handle-all-alert-types---native-modern/video.webm]]
+
+[[ATTACHMENT|test-alertfunction-handle-all-alert-types---native-modern/error-context.md]]
+
+[[ATTACHMENT|test-alertfunction-handle-all-alert-types---native-modern/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/button.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="1" skipped="0" time="2.561" errors="0">
+<testcase name="basic test" classname="test/button.test.js" time="2.561">
+<failure message="button.test.js:4:1 basic test" type="FAILURE">
+<![CDATA[  test/button.test.js:4:1 › basic test ─────────────────────────────────────────────────────────────
+
+    ReferenceError: expect is not defined
+
+       at pages/ButtonPage.js:23
+
+      21 |
+      22 |     async verifyButtonPageURL() {
+    > 23 |         await expect(this.page).toHaveURL("https://letcode.in/button");
+         |         ^
+      24 |     }
+      25 |
+      26 |     async clickHomeButton() {
+        at ButtonPage.verifyButtonPageURL (/Users/grootan/Documents/playWright Learning/pages/ButtonPage.js:23:9)
+        at ButtonPage.performAllButtonActions (/Users/grootan/Documents/playWright Learning/pages/ButtonPage.js:62:20)
+        at /Users/grootan/Documents/playWright Learning/test/button.test.js:7:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/test-button-basic-test/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-button-basic-test/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-button-basic-test/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/test-button-basic-test/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/test-button-basic-test/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-button-basic-test/test-failed-1.png]]
+
+[[ATTACHMENT|test-button-basic-test/video.webm]]
+
+[[ATTACHMENT|test-button-basic-test/error-context.md]]
+
+[[ATTACHMENT|test-button-basic-test/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/dropdown.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="0" skipped="0" time="2.322" errors="0">
+<testcase name="basic test" classname="test/dropdown.test.js" time="2.322">
+</testcase>
+</testsuite>
+<testsuite name="test/file.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="1" skipped="0" time="2.386" errors="0">
+<testcase name="file test" classname="test/file.test.js" time="2.386">
+<failure message="file.test.js:5:1 file test" type="FAILURE">
+<![CDATA[  test/file.test.js:5:1 › file test ────────────────────────────────────────────────────────────────
+
+    Error: ENOENT: no such file or directory, stat '/Users/grootan/Documents/playWright Learning/test-resource/Dinesh-TestEngineer2-3YOE.pdf'
+
+       at pages/FilePage.js:18
+
+      16 |
+      17 |     async uploadFile(filePath) {
+    > 18 |         await this.page.setInputFiles(this.chooseFileBtn, filePath);
+         |         ^
+      19 |         await this.page.locator(this.chooseFileBtn).click();
+      20 |     }
+      21 |
+        at FilePage.uploadFile (/Users/grootan/Documents/playWright Learning/pages/FilePage.js:18:9)
+        at FilePage.uploadAndVerifyFile (/Users/grootan/Documents/playWright Learning/pages/FilePage.js:37:9)
+        at /Users/grootan/Documents/playWright Learning/test/file.test.js:11:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/test-file-file-test/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-file-file-test/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-file-file-test/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/test-file-file-test/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/test-file-file-test/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-file-file-test/test-failed-1.png]]
+
+[[ATTACHMENT|test-file-file-test/video.webm]]
+
+[[ATTACHMENT|test-file-file-test/error-context.md]]
+
+[[ATTACHMENT|test-file-file-test/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/frame.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="0" skipped="0" time="4.331" errors="0">
+<testcase name="frametest" classname="test/frame.test.js" time="4.331">
+</testcase>
+</testsuite>
+<testsuite name="test/input.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="0" skipped="0" time="2.118" errors="0">
+<testcase name="basic test" classname="test/input.test.js" time="2.118">
+<system-out>
+<![CDATA[Value in getMe field: [1mnull[22m
+Is 'noEdit' disabled: [33mtrue[39m
+Is 'dontwrite' editable: [33mfalse[39m
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/login.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="1" skipped="0" time="2.532" errors="0">
+<testcase name="basic test" classname="test/login.test.js" time="2.532">
+<failure message="login.test.js:4:1 basic test" type="FAILURE">
+<![CDATA[  test/login.test.js:4:1 › basic test ──────────────────────────────────────────────────────────────
+
+    ReferenceError: expect is not defined
+
+       at pages/LoginPage.js:19
+
+      17 |
+      18 |     async verifyLoginTitle() {
+    > 19 |         await expect(this.page.locator(this.loginTitle)).toHaveText("Login");
+         |         ^
+      20 |     }
+      21 |
+      22 |     async fillUsername(username) {
+        at LoginPage.verifyLoginTitle (/Users/grootan/Documents/playWright Learning/pages/LoginPage.js:19:9)
+        at LoginPage.login (/Users/grootan/Documents/playWright Learning/pages/LoginPage.js:39:20)
+        at /Users/grootan/Documents/playWright Learning/test/login.test.js:7:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/test-login-basic-test/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-login-basic-test/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-login-basic-test/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/test-login-basic-test/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/test-login-basic-test/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-login-basic-test/test-failed-1.png]]
+
+[[ATTACHMENT|test-login-basic-test/video.webm]]
+
+[[ATTACHMENT|test-login-basic-test/error-context.md]]
+
+[[ATTACHMENT|test-login-basic-test/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/table.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="0" skipped="0" time="3.003" errors="0">
+<testcase name="basic test" classname="test/table.test.js" time="3.003">
+<system-out>
+<![CDATA[Running Total: [33m150[39m
+Running Total: [33m330[39m
+Running Total: [33m378[39m
+Running Total: [33m858[39m
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test/windows.test.js" timestamp="2025-08-22T10:27:44.139Z" hostname="" tests="1" failures="1" skipped="0" time="4.825" errors="0">
+<testcase name="page" classname="test/windows.test.js" time="4.825">
+<failure message="windows.test.js:5:1 page" type="FAILURE">
+<![CDATA[  test/windows.test.js:5:1 › page ──────────────────────────────────────────────────────────────────
+
+    ReferenceError: expect is not defined
+
+       at pages/WindowPage.js:30
+
+      28 |
+      29 |     async verifyNewWindowURL(newPage, expectedURL) {
+    > 30 |         await expect(newPage).toHaveURL(expectedURL);
+         |         ^
+      31 |     }
+      32 |
+      33 |     async closeWindow(newPage) {
+        at WindowPage.verifyNewWindowURL (/Users/grootan/Documents/playWright Learning/pages/WindowPage.js:30:9)
+        at /Users/grootan/Documents/playWright Learning/test/windows.test.js:11:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/test-windows-page/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/test-windows-page/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-windows-page/video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-windows-page/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-windows-page/error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/test-windows-page/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/test-windows-page/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[Workspace | LetCode with Koushik
+
+[[ATTACHMENT|test-windows-page/test-failed-1.png]]
+
+[[ATTACHMENT|test-windows-page/test-failed-2.png]]
+
+[[ATTACHMENT|test-windows-page/video-1.webm]]
+
+[[ATTACHMENT|test-windows-page/video.webm]]
+
+[[ATTACHMENT|test-windows-page/error-context.md]]
+
+[[ATTACHMENT|test-windows-page/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

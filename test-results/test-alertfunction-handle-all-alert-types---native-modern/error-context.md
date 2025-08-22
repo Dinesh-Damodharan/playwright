@@ -1,0 +1,50 @@
+# Page snapshot
+
+```yaml
+- navigation "main navigation":
+  - link "letcode":
+    - /url: /
+    - img "letcode"
+  - link "Work-Space":
+    - /url: /test
+  - text: Products Grooming
+  - link "Courses":
+    - /url: /courses
+  - link "Contact":
+    - /url: /contact
+  - button ""
+- heading "Alert" [level=1]
+- text: Accept the Alert
+- button "Simple Alert"
+- text: Dismiss the Alert & print the alert text
+- button "Confirm Alert"
+- text: Type your name & accept
+- button "Prompt Alert"
+- text: Sweet alert
+- button "Modern Alert"
+- paragraph: Insight
+- text:  On completion of this exercise, you can learn the following concepts.
+- list:
+  - listitem: switchTo()
+  - listitem: accept()
+  - listitem: dismiss()
+  - listitem: getText()
+  - listitem: sendKeys()
+  - listitem: Sweet Alert
+- iframe
+- button "Watch tutorial"
+- insertion
+- insertion
+- insertion:
+  - iframe
+- contentinfo:
+  - paragraph: LetCode by Koushik Chatterjee
+  - paragraph: Empowering Test Automation Engineers through learning
+  - paragraph:
+    - text: © 2025 LetCode | Created by
+    - link "Koushik Chatterjee":
+      - /url: https://www.linkedin.com/in/ortoni/
+    - text: "&"
+    - link "Bollineni Lakshmi Yaswanth":
+      - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+```
