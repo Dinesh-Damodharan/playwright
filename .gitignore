@@ -1,1 +1,8 @@
-node_modules
+# Ignore Python virtualenv
+.venv/
+
+# Ignore Node dependencies
+node_modules/
+
+# Ignore Playwright cache/binaries
+playwright/.cache/
